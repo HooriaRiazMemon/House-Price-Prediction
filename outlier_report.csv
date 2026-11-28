@@ -1,0 +1,6 @@
+Column,Lower Limit,Upper Limit,Outliers Count
+SalePrice,3937.5,340037.5,61
+GrLivArea,158.625,2747.625,31
+LotArea,1481.5,17673.5,69
+TotalBsmtSF,42.0,2052.0,61
+1stFlrSF,118.125,2155.125,20
